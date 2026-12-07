@@ -1,0 +1,40 @@
+## Build and output directories
+bin/
+obj/
+out/
+dist/
+
+## Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+
+## VS Code & JetBrains
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+
+## OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+## Node
+node_modules/
+npm-debug.log*
+
+## Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+## Runtime RSVP data
+data/rsvps.json
+data/*.tmp
