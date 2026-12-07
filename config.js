@@ -76,32 +76,32 @@ window.WEDDING_CONFIG = {
     {
       url: "./images/gallery/photo-1.jpg",
       thumb: "./images/gallery/photo-1-thumb.jpg",
-      title: "Nhìn nhau thật lâu"
+          title: "Nắm tay nhau đi hết chặng đường dài"
     },
     {
       url: "./images/gallery/photo-2.jpg",
       thumb: "./images/gallery/photo-2-thumb.jpg",
-      title: "Nắm tay nhau đi hết chặng đường dài"
+      title: "Nụ cười hạnh phúc ngày chung đôi"
     },
     {
       url: "./images/gallery/photo-3.jpg",
       thumb: "./images/gallery/photo-3-thumb.jpg",
-      title: "Nụ cười hạnh phúc ngày chung đôi"
+      title: "Bên nhau hết cuộc đời"
     },
     {
       url: "./images/gallery/photo-4.jpg",
       thumb: "./images/gallery/photo-4-thumb.jpg",
-      title: "Khoảnh khắc rạng rỡ bên hoa cưới"
+      title: "Kề vai sát cánh bên nhau"
     },
     {
       url: "./images/gallery/photo-5.jpg",
       thumb: "./images/gallery/photo-5-thumb.jpg",
-      title: "Cái ôm ấm áp ngày về chung nhà"
+      title: "Cùng nhau cười thật tươi nhé"
     },
     {
       url: "./images/gallery/photo-6.jpg",
       thumb: "./images/gallery/photo-6-thumb.jpg",
-      title: "Cùng nhau cười thật tươi nhé"
+      title: "Cái ôm ấm áp ngày về chung nhà"
     },
     {
       url: "./images/gallery/photo-7.jpg",
