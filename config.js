@@ -11,20 +11,20 @@ window.WEDDING_CONFIG = {
   // Ảnh cưới chung hiển thị ở mục Cô Dâu & Chú Rể
   couplePhoto: "./images/couple/special.jpg",
   groom: {
-    fullName: "Đồng Tiến Sỹ",
-    shortName: "Đồng Sỹ",
+    fullName: "Phan Hữu Hiếu",
+    shortName: "Phan Hiếu",
     bio: "Cổ điển, tôn trọng, ngáo ngơ nhưng luôn yêu em.",
-    fatherName: "Đồng Văn Thuận",
-    motherName: "Mai Thị Huyên",
-    phone: "0332 357 536",
+    fatherName: "Phan Hữu Trung",
+    motherName: "Nguyễn Thị Thơm",
+    phone: "0971 895 303",
   },
   bride: {
-    fullName: "Phùng Thị Bích",
-    shortName: "Phùng Bích",
+    fullName: "Kim Hồng Lanh",
+    shortName: "Hồng Lanh",
     bio: "Xinh đẹp, chăm chỉ và luôn quan tâm đến anh.",
-    fatherName: "Phùng Văn Trọng",
-    motherName: "Trần Thị Xã",
-    phone: "0384 238 572",
+    fatherName: "Kim Văn Thi",
+    motherName: "Trần Thị Gót",
+    phone: "0987 654 321",
   },
 
   // THỜI GIAN & THÔNG ĐIỆP CHÍNH
@@ -54,8 +54,8 @@ window.WEDDING_CONFIG = {
       date: "02/01/2027",
       calendarDate: "20270102T090000",
       venue: "Tư Gia Nhà Gái",
-      address: "Thôn Toại An, xã Chí Minh, TP Hải Phòng",
-      mapUrl: "https://www.google.com/maps?q=20.8302213,106.4092747",
+      address: "Thôn Lê Hồng, xã Bắc Thanh Miện, TP Hải Phòng",
+      mapUrl: "https://maps.app.goo.gl/UEZXHSHELDZkLhbx8",
       note: "Lễ xuất giá và tiệc trà thân mật tại tư gia nhà gái."
     },
     {
@@ -64,8 +64,8 @@ window.WEDDING_CONFIG = {
       date: "02/01/2027",
       calendarDate: "20270102T100000",
       venue: "Tư Gia Nhà Trai",
-      address: "1/26/16 phố Đa Cẩm, phường Việt Hoà, TP Hải Phòng",
-      mapUrl: "https://www.google.com/maps?q=20.9481853,106.3017095",
+      address: "Thôn Lê Hồng, xã Bắc Thanh Miện, TP Hải Phòng",
+      mapUrl: "https://maps.app.goo.gl/Rygr6Gkv9SFtfnyFA",
       note: "Lễ rước dâu và làm lễ gia tiên tại gia đình nhà trai."
     }
   ],
@@ -76,32 +76,32 @@ window.WEDDING_CONFIG = {
     {
       url: "./images/gallery/photo-1.jpg",
       thumb: "./images/gallery/photo-1-thumb.jpg",
-          title: "Nắm tay nhau đi hết chặng đường dài"
+      title: "Nhìn nhau thật lâu"
     },
     {
       url: "./images/gallery/photo-2.jpg",
       thumb: "./images/gallery/photo-2-thumb.jpg",
-      title: "Nụ cười hạnh phúc ngày chung đôi"
+      title: "Nắm tay nhau đi hết chặng đường dài"
     },
     {
       url: "./images/gallery/photo-3.jpg",
       thumb: "./images/gallery/photo-3-thumb.jpg",
-      title: "Bên nhau hết cuộc đời"
+      title: "Nụ cười hạnh phúc ngày chung đôi"
     },
     {
       url: "./images/gallery/photo-4.jpg",
       thumb: "./images/gallery/photo-4-thumb.jpg",
-      title: "Kề vai sát cánh bên nhau"
+      title: "Khoảnh khắc rạng rỡ bên hoa cưới"
     },
     {
       url: "./images/gallery/photo-5.jpg",
       thumb: "./images/gallery/photo-5-thumb.jpg",
-      title: "Cùng nhau cười thật tươi nhé"
+      title: "Cái ôm ấm áp ngày về chung nhà"
     },
     {
       url: "./images/gallery/photo-6.jpg",
       thumb: "./images/gallery/photo-6-thumb.jpg",
-      title: "Cái ôm ấm áp ngày về chung nhà"
+      title: "Cùng nhau cười thật tươi nhé"
     },
     {
       url: "./images/gallery/photo-7.jpg",

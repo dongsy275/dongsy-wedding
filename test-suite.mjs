@@ -206,8 +206,8 @@ async function runTests() {
 
     // TEST 1: Page Title & Couple Names
     console.log('\n--- 1. Page Title & Couple Names ---');
-    const cfgGroom = await client.eval('window.WEDDING_CONFIG?.groom?.shortName || window.WEDDING_CONFIG?.groom?.name || "Đồng Sỹ"');
-    const cfgBride = await client.eval('window.WEDDING_CONFIG?.bride?.shortName || window.WEDDING_CONFIG?.bride?.name || "Phùng Bích"');
+    const cfgGroom = await client.eval('window.WEDDING_CONFIG?.groom?.shortName || window.WEDDING_CONFIG?.groom?.name || "Phan Hiếu"');
+    const cfgBride = await client.eval('window.WEDDING_CONFIG?.bride?.shortName || window.WEDDING_CONFIG?.bride?.name || "Hồng Lanh"');
 
     const pageTitle = await client.eval('document.title');
     assert('Page title contains couple names', pageTitle.includes(cfgGroom) && pageTitle.includes(cfgBride), `Got: ${pageTitle}`);
